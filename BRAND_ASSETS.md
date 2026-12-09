@@ -9,7 +9,7 @@ these asset sets:
 - `Muralume/Resources/Assets.xcassets/MenuBarMark.imageset/`
 
 The Muralume name is reserved as project branding. The visual assets are
-Copyright (c) 2026 hcl. All rights are reserved.
+Copyright (c) 2026 ChengLong Hu. All rights are reserved.
 
 You may use the visual assets only as needed to build, run, and evaluate an
 unmodified copy of this repository. They may not be used to identify or
